@@ -1,4 +1,4 @@
-# Dan_TechStore - Sistema de Banco de Dados
+# Dan_TechStore - Sistema de Banco de Dados 
 
 ## 📋 Descrição do Projeto
 Este projeto consiste na modelagem e implementação de um banco de dados relacional para a **Dan_TechStore**, uma loja de informática online. [cite_start]O sistema gerencia o fluxo de vendas, desde o cadastro de clientes e produtos até o controle de estoque e pedidos[cite: 2, 33].
